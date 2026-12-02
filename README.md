@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0485-max-consecutive-ones](https://github.com/rishavranjan07/Leetcode-Questions/tree/master/0485-max-consecutive-ones) |
 | [0628-maximum-product-of-three-numbers](https://github.com/rishavranjan07/Leetcode-Questions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0860-lemonade-change](https://github.com/rishavranjan07/Leetcode-Questions/tree/master/0860-lemonade-change) |
+| [1202-smallest-string-with-swaps](https://github.com/rishavranjan07/Leetcode-Questions/tree/master/1202-smallest-string-with-swaps) |
 | [1260-shift-2d-grid](https://github.com/rishavranjan07/Leetcode-Questions/tree/master/1260-shift-2d-grid) |
 | [1352-product-of-the-last-k-numbers](https://github.com/rishavranjan07/Leetcode-Questions/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/rishavranjan07/Leetcode-Questions/tree/master/1357-apply-discount-every-n-orders) |
@@ -109,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0030-substring-with-concatenation-of-all-words](https://github.com/rishavranjan07/Leetcode-Questions/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0032-longest-valid-parentheses](https://github.com/rishavranjan07/Leetcode-Questions/tree/master/0032-longest-valid-parentheses) |
 | [0079-word-search](https://github.com/rishavranjan07/Leetcode-Questions/tree/master/0079-word-search) |
+| [1202-smallest-string-with-swaps](https://github.com/rishavranjan07/Leetcode-Questions/tree/master/1202-smallest-string-with-swaps) |
 | [1927-sum-game](https://github.com/rishavranjan07/Leetcode-Questions/tree/master/1927-sum-game) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/rishavranjan07/Leetcode-Questions/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/rishavranjan07/Leetcode-Questions/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
@@ -156,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/rishavranjan07/Leetcode-Questions/tree/master/0268-missing-number) |
 | [0455-assign-cookies](https://github.com/rishavranjan07/Leetcode-Questions/tree/master/0455-assign-cookies) |
 | [0628-maximum-product-of-three-numbers](https://github.com/rishavranjan07/Leetcode-Questions/tree/master/0628-maximum-product-of-three-numbers) |
+| [1202-smallest-string-with-swaps](https://github.com/rishavranjan07/Leetcode-Questions/tree/master/1202-smallest-string-with-swaps) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/rishavranjan07/Leetcode-Questions/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/rishavranjan07/Leetcode-Questions/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3536-maximum-product-of-two-digits](https://github.com/rishavranjan07/Leetcode-Questions/tree/master/3536-maximum-product-of-two-digits) |
@@ -180,6 +183,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0037-sudoku-solver](https://github.com/rishavranjan07/Leetcode-Questions/tree/master/0037-sudoku-solver) |
 | [0041-first-missing-positive](https://github.com/rishavranjan07/Leetcode-Questions/tree/master/0041-first-missing-positive) |
 | [0268-missing-number](https://github.com/rishavranjan07/Leetcode-Questions/tree/master/0268-missing-number) |
+| [1202-smallest-string-with-swaps](https://github.com/rishavranjan07/Leetcode-Questions/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/rishavranjan07/Leetcode-Questions/tree/master/1357-apply-discount-every-n-orders) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/rishavranjan07/Leetcode-Questions/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3020-find-the-maximum-number-of-elements-in-subset](https://github.com/rishavranjan07/Leetcode-Questions/tree/master/3020-find-the-maximum-number-of-elements-in-subset) |
@@ -215,6 +219,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0079-word-search](https://github.com/rishavranjan07/Leetcode-Questions/tree/master/0079-word-search) |
+| [1202-smallest-string-with-swaps](https://github.com/rishavranjan07/Leetcode-Questions/tree/master/1202-smallest-string-with-swaps) |
 ## Algorithm X
 |  |
 | ------- |
@@ -335,6 +340,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/rishavranjan07/Leetcode-Questions/tree/master/1202-smallest-string-with-swaps) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/rishavranjan07/Leetcode-Questions/tree/master/3286-find-a-safe-walk-through-a-grid) |
 ## Graph Theory
 |  |
@@ -348,5 +354,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Union-Find
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/rishavranjan07/Leetcode-Questions/tree/master/1202-smallest-string-with-swaps) |
 | [2076-process-restricted-friend-requests](https://github.com/rishavranjan07/Leetcode-Questions/tree/master/2076-process-restricted-friend-requests) |
 <!---LeetCode Topics End-->
